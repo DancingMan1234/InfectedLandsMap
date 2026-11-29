@@ -26,7 +26,6 @@ window.MAP_CATEGORIES = [
   { id: "GreenCrate",  group: "Lootable",       name: "Army Crate",  icon: "🪖", color: "#664c26" },
   { id: "TanCrate",    group: "Lootable",       name: "Weapon Crate",    icon: "🔫", color: "#3b82f6" },
   { id: "ClothesRacks",  group: "Lootable",       name: "Clothing Rack", icon: "👕", color: "#f59e0b" },
-  { id: "HardwareShelves",       group: "Lootable", name: "Hardware Shelves",    icon: "🛠️", color: "#cec54b" },
   { id: "MedicalSupply",    group: "Lootable", name: "Medical Shelves/Crate",    icon: "💊", color: "#da403b" },
   { id: "GunStore",    group: "Lootable", name: "Gun Store / Gun Store Crates",    icon: "⚔️", color: "#634000" },
   { id: "PoliceStation",    group: "Lootable", name: "Police Station / Police Crates",    icon: "🚔", color: "#223c92" },
@@ -85,11 +84,13 @@ window.MAP_MARKERS = [
   {"id":"FoodStore_mwy78rsf","type":"FoodStore","name":"Pineville Diner","x":-675,"z":-28,"desc":"Full Diner, Gas station next door for a little bit more food"},
   {"id":"MedicalSupply_mwygyoq4","type":"MedicalSupply","name":"Hospital","x":-60,"z":49,"desc":"17x 2 per room upstairs, 5 downstairs"},
   {"id":"MedicalStore_mwygz794","type":"MedicalStore","name":"Hospital","x":-70,"z":52,"desc":"Filled with Medical Crates"},
-  {"id":"GreenCrate_mwyu1c4a","type":"GreenCrate","name":"Louisville Park Army Crate","x":115,"z":177,"desc":"1x, inside the centre green tent"},
+  {"id":"GreenCrate_mwyu1c4a","type":"GreenCrate","name":"Louisville Park Army Crate","x":115,"z":177,"desc":"1x, Inside the Centre Green Tent"},
   {"id":"GreenCrate_mwyva8td","type":"GreenCrate","name":"Crashed Plane Army Crate","x":-429,"z":100,"desc":"2x, One towards the back of the plane in the grass, one underneath the sunshade."},
 
   {"id":"HardwareStore_mwyuc00r","type":"HardwareStore","name":"Louisville Corner Hardware Store","x":90,"z":144,"desc":"15x Hardware shelves, Last building in the line "},
   {"id":"LockedRooms_mwyusi9p","type":"LockedRooms","name":"Louisville Police Station Armory","x":60,"z":178,"desc":"Requires Police Keycard. 5x Police Chests, 4x Police Lockers, 3x Blue Lockers, 3x Weapon Crates, 5x Ammo Crates, 1x Medical Crate"},
   {"id":"GunStore_mwyvrsqj","type":"GunStore","name":"Mayfield Gun Store","x":427,"z":670,"desc":"14x GS Shelves"},
   {"id":"LockedRooms_mwyvsss4","type":"LockedRooms","name":"Mayfield Gun Store Locked Room","x":412,"z":670,"desc":"5x GS Displays, 3x GS Shelves, 1x GS Locker"},
+  {"id":"LockedRooms_mx1837t6","type":"LockedRooms","name":"Louisville Gun Store Armory","x":-4,"z":211,"desc":"4x GS Lockers, 5x Ammo Crates, 4x Weapon Crates [BROKEN], 2x Army Crates [BROKEN]"},
+  {"id":"GunStore_mx185aoh","type":"GunStore","name":"Louisville Gun Store","x":-5,"z":221,"desc":"8x GS Shelves, 3x GS Lockers, 4x GS Display Cabinets [BROKEN]"},
 ];
