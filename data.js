@@ -4,7 +4,7 @@
 window.MAP_CONFIG = {
   title: "Infected Lands Interactive Map FOR FM 😈",
   creator: "Discord: @LucklessLeaf625, Roblox: @DancingMan1234",
-  version: "1.8.5",
+  version: "1.9",
 
   // Your map image (a top-down screenshot/render of your game world).
   image: "map.png",
@@ -75,7 +75,7 @@ window.MAP_MARKERS = [
   {"id":"FoodStore_mwx7l20t","type":"FoodStore","name":"Southpoint Food Maket","x":466,"z":-692,"desc":""},
   {"id":"FoodStore_mwx7lwlk","type":"FoodStore","name":"Southpoint Diner","x":481,"z":-692,"desc":""},
 
-  {"id":"GreenCrate_mwy68rzf","type":"GreenCrate","name":"Radio Tower Army Crate","x":-819,"z":245,"desc":"2x, both on the first platform"},
+  {"id":"GreenCrate_mwy68rzf","type":"GreenCrate","name":"Radio Tower Army Crate","x":-819,"z":245,"desc":"6x(!!!), Three on the ground, Three on the first level."},
 
   {"id":"GunStore_mwy6ozoo","type":"GunStore","name":"Pineville Gun store","x":-685,"z":73,"desc":"2x GS Lockers, 8x GS Shelves, 4x GS Displays"},
 
@@ -91,6 +91,11 @@ window.MAP_MARKERS = [
   {"id":"LockedRooms_mwyusi9p","type":"LockedRooms","name":"Louisville Police Station Armory","x":60,"z":178,"desc":"Requires Police Keycard. 5x Police Chests, 4x Police Lockers, 3x Blue Lockers, 3x Weapon Crates, 5x Ammo Crates, 1x Medical Crate"},
   {"id":"GunStore_mwyvrsqj","type":"GunStore","name":"Mayfield Gun Store","x":427,"z":670,"desc":"14x GS Shelves"},
   {"id":"LockedRooms_mwyvsss4","type":"LockedRooms","name":"Mayfield Gun Store Locked Room","x":412,"z":670,"desc":"5x GS Displays, 3x GS Shelves, 1x GS Locker"},
-  {"id":"LockedRooms_mx1837t6","type":"LockedRooms","name":"Louisville Gun Store Armory","x":-4,"z":211,"desc":"4x GS Lockers, 5x Ammo Crates, 4x Weapon Crates [BROKEN], 2x Army Crates [BROKEN]"},
-  {"id":"GunStore_mx185aoh","type":"GunStore","name":"Louisville Gun Store","x":-5,"z":221,"desc":"8x GS Shelves, 3x GS Lockers, 4x GS Display Cabinets [BROKEN]"},
+  {"id":"LockedRooms_mx1837t6","type":"LockedRooms","name":"Louisville Gun Store Armory","x":-4,"z":211,"desc":"4x GS Lockers, 5x Ammo Crates, 4x Weapon Crates, 2x Army Crates"},
+  {"id":"GunStore_mx185aoh","type":"GunStore","name":"Louisville Gun Store","x":-5,"z":221,"desc":"8x GS Shelves, 3x GS Lockers, 4x GS Display Cabinets"},
+
+  {"id":"GreenCrate_mx5a9lrp","type":"GreenCrate","name":"Overrun Checkpoint Army Crates","x":232,"z":428,"desc":"2x, On either ends near the police cars."},
+  {"id":"MedicalSupply_mx5adqwe","type":"MedicalSupply","name":"Lab Medical Supplys","x":-446,"z":684,"desc":"6x, 2x Cabinets, 4x New Lab Refrigerators"},
+  {"id":"GreenCrate_mx5aegpl","type":"GreenCrate","name":"Lab Army Crates","x":-492,"z":689,"desc":"2x, Inside the Main Lab building"},
+  {"id":"TanCrate_mx5aeqda","type":"TanCrate","name":"Lab Weapon Crate","x":-471,"z":676,"desc":"1x, Inside the Main Lab building"},
 ];
